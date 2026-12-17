@@ -44,8 +44,6 @@ PLC Foxtrot představuje řídicí systém používaný při automatizaci budov.
 
 Mosaic sloužil k vytvoření řídicího programu. Použil jsem grafický jazyk CFC, který umožňuje propojit funkční bloky do přehledného schématu. V programu se používají například bloky `R_TRIG`, `XOR`, `AND`, `OR`, `NOT`, `SEL`, `GT`, `GE`, `LT`, `NE` a `LIMIT`.
 
-Důležitou součástí ladění byla kontrola pořadí vykonávání bloků. V CFC může pořadí ovlivnit správné zpracování impulsních signálů i nulování nastavených hodnot.
-
 ### 3.3 WebMaker
 
 WebMaker jsem využil pro zobrazení aktuálního stavu světel a zadávání uživatelských povelů. Webové rozhraní obsahuje dvě propojené stránky: hlavní **Vizualizaci** s půdorysem domu a stránku **Nastavení osvětlení**.

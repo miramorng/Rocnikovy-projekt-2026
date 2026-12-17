@@ -167,5 +167,3 @@ V ročníkové práci jsem navrhl a vytvořil řídicí program inteligentního 
 Program umožňuje samostatné a centrální spínání, časově řízený denní/noční režim, individuální regulaci jasu a jeho uzamčení. Funkce byly ověřovány v simulaci PLC. Projekt ukazuje možnosti využití programovatelného automatu při řízení osvětlení budov.
 
 ---
-
-*Před odevzdáním doplňte jméno, školu a originální zdrojový projekt Mosaic. Screenshoty jsou ilustrační z vývoje programu a některé zachycují stav před spuštěním simulace (HALT).*

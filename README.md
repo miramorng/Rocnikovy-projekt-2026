@@ -15,7 +15,7 @@ pomocí PLC Foxtrot a jazyka CFC.
 
 ## Dokumentace
 
-[📘 Kompletní technický elaborát](dokumentace/ELABORAT.md)
+[Kompletní technický elaborát](dokumentace/ELABORAT.md)
 
 ## Realizace
 

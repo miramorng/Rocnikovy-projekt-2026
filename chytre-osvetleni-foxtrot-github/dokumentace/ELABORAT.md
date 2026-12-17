@@ -56,10 +56,10 @@ WebMaker jsem využil pro zobrazení aktuálního stavu světel a zadávání u�
 | L2 | Kuchyň | `SVETLO_L2` | `JAS_L2` | `JAS_DOCASNY_L2` | `ZAMEK_JAS_L2` |
 | L3 | Ložnice | `SVETLO_L3` | `JAS_L3` | `JAS_DOCASNY_L3` | `ZAMEK_JAS_L3` |
 | L4 | Koupelna | `SVETLO_L4` | `JAS_L4` | `JAS_DOCASNY_L4` | `ZAMEK_JAS_L4` |
-| L5 | Chodba 2 | `SVETLO_L5` | `JAS_L5` | `JAS_DOCASNY_L5` | `ZAMEK_JAS_L5` |
-| L6 | Chodba 1 | `SVETLO_L6` | `JAS_L6` | `JAS_DOCASNY_L6` | `ZAMEK_JAS_L6` |
-| L7 | Jídelna | `SVETLO_L7` | `JAS_L7` | `JAS_DOCASNY_L7` | `ZAMEK_JAS_L7` |
-| L8 | WC | `SVETLO_L8` | `JAS_L8` | `JAS_DOCASNY_L8` | `ZAMEK_JAS_L8` |
+| L5 | Chodba 1 | `SVETLO_L5` | `JAS_L5` | `JAS_DOCASNY_L5` | `ZAMEK_JAS_L5` |
+| L6 | Chodba 2 | `SVETLO_L6` | `JAS_L6` | `JAS_DOCASNY_L6` | `ZAMEK_JAS_L6` |
+| L7 | WC | `SVETLO_L7` | `JAS_L7` | `JAS_DOCASNY_L7` | `ZAMEK_JAS_L7` |
+| L8 | Jídelna | `SVETLO_L8` | `JAS_L8` | `JAS_DOCASNY_L8` | `ZAMEK_JAS_L8` |
 
 Ve WebMakeru se proměnné typicky uvádějí s prefixem `Main.`, například `Main.JAS_DOCASNY_L1`.
 

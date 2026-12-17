@@ -3,9 +3,9 @@
 ## Návrh a realizace inteligentního osvětlení rodinného domu pomocí PLC Foxtrot
 
 **Ročníková práce**  
-Autor: **[Jméno a příjmení]**  
-Škola: **[Název školy]**  
-Obor: **[Studijní obor]**  
+Autor: **Miroslav Šeps**  
+Škola: **SPŠ EL-IT Dobruška**  
+Obor: **Elektrotechnika**  
 Školní rok: **2026/2027**  
 Vývojové prostředí: **Mosaic 2026.1**  
 Programovací jazyk: **CFC**  

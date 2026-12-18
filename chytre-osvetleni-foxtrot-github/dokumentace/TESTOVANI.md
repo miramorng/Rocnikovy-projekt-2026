@@ -1,6 +1,6 @@
 # Testování projektu
 
-Testování probíhalo v simulovaném prostředí PLC. Následující tabulka odděluje **již ověřené chování** od **doporučených závěrečných kontrol**. Nejde o protokol měření fyzického zařízení.
+Testování probíhalo v simulovaném prostředí PLC. Následující tabulka odděluje **již ověřené chování** od **doporučených závěrečných kontrol**.
 
 ## Ověřené funkce
 

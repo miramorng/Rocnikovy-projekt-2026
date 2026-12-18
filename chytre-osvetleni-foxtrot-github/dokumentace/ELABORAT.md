@@ -5,8 +5,6 @@
 
 **Ročníková práce**  
 Autor: **Miroslav Šeps**  
-Škola: **SPŠ EL-IT Dobruška**  
-Obor: **Elektrotechnika**  
 Školní rok: **2026/2027**  
 Vývojové prostředí: **Mosaic 2026.1**  
 Programovací jazyk: **CFC**  

@@ -168,4 +168,9 @@ V ročníkové práci jsem navrhl a vytvořil řídicí program inteligentního 
 
 Program umožňuje samostatné a centrální spínání, časově řízený denní/noční režim, individuální regulaci jasu a jeho uzamčení. Funkce byly ověřovány v simulaci PLC. Projekt ukazuje možnosti využití programovatelného automatu při řízení osvětlení budov.
 
+## 10. Citace
+
+Mosaic - programování PLC. Online. Teco a.s. - Portál. Dostupné z: https://www.tecomat.cz/index.php/sw-nastroje/mosaic-programovani-plc. [cit. 2026-12-18].
++ AI (Teco AI nebo ChatGPT)
+
 ---

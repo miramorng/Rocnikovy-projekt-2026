@@ -1,3 +1,4 @@
+
 # Technický elaborát
 
 ## Návrh a realizace inteligentního osvětlení rodinného domu pomocí PLC Foxtrot
@@ -130,7 +131,8 @@ Díky tomu je možné například nastavit 75 %, zamknout jas, světlo vypnout a
 
 **Ukázka CFC zapojení zámku pro L1:**
 
-![CFC pro zámek a uchování jasu L1](../obrazky/cfc-zamek-l1.png)
+<img width="879" height="367" alt="Mosaic Program" src="https://github.com/user-attachments/assets/6a9ba023-c32b-47b3-92fc-ae558cd81245" />
+
 
 ## 6. Webová vizualizace
 
@@ -140,13 +142,15 @@ Hlavní stránka zobrazuje jednoduchý technický půdorys domu se všemi osmi m
 
 Vpravo je panel centrálního ovládání se stavovým tlačítkem, indikací denního nebo nočního režimu, nastavením základního nočního jasu, začátkem a koncem nočního intervalu a aktuálním časem PLC.
 
-![Hlavní vizualizace s půdorysem](../obrazky/vizualizace-pudorys.png)
+<img width="1424" height="494" alt="Mosaic Půdorys" src="https://github.com/user-attachments/assets/7e420a1e-4ece-4277-9d32-8b02cb526358" />
+
 
 ### 6.2 Stránka Nastavení osvětlení
 
 Druhá stránka obsahuje osm samostatných panelů. Každý panel zobrazuje žárovku, aktuální jas, pole pro přesné zadání vlastní hodnoty, tlačítka **Výchozí / 25 % / 50 % / 75 % / 100 %** a tlačítko pro uzamčení nebo odemčení vlastního jasu. V horní části je odkaz zpět na půdorys.
 
-![Nastavení všech světel](../obrazky/nastaveni-osvetleni.png)
+<img width="1477" height="864" alt="Mosaic Nastavení světel" src="https://github.com/user-attachments/assets/a3e178bd-5026-421e-863d-cdb9d74836b3" />
+
 
 ## 7. Testování
 

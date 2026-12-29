@@ -165,7 +165,9 @@ Podrobný přehled doložených testů a doporučených závěrečných zkoušek
 
 ## 9. Videoukázka uživatelského rozhraní
 
-https://github.com/user-attachments/assets/86ba66a5-c91c-4cc1-8258-dc6d3b97c636
+
+https://github.com/user-attachments/assets/22e5ccca-17eb-4609-9683-534f0f290da8
+
 
 ## 10. Zhodnocení a možná rozšíření
 

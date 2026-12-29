@@ -158,10 +158,7 @@ Podrobný přehled doložených testů a doporučených závěrečných zkoušek
 
 ## 8. Videoukázka programu
 
-
-
-
-
+https://github.com/user-attachments/assets/b0ed4df0-8ba3-4177-a04a-51fd3eaaf2dd
 
 ## 9. Videoukázka uživatelského rozhraní
 

@@ -156,23 +156,30 @@ Testování probíhalo v simulaci PLC. Postupně byly ověřovány funkce regula
 
 Podrobný přehled doložených testů a doporučených závěrečných zkoušek je uveden v souboru [TESTOVANI.md](TESTOVANI.md).
 
-## 8. Videoukázka uživatelského rozhraní
+## 8. Videoukázka programu
+
+
+
+
+
+
+## 9. Videoukázka uživatelského rozhraní
 
 https://github.com/user-attachments/assets/86ba66a5-c91c-4cc1-8258-dc6d3b97c636
 
-## 9. Zhodnocení a možná rozšíření
+## 10. Zhodnocení a možná rozšíření
 
 Cíle projektu byly z hlediska řídicí logiky a simulované vizualizace splněny. Program umožňuje individuální i centrální ovládání, časové režimy, nastavení jasu a uzamčení vlastní intenzity.
 
 V budoucnu by bylo možné systém rozšířit o fyzické připojení stmívatelných svítidel, další tlačítkové vstupy, snímače přítomnosti nebo měření spotřeby energie. Tato rozšíření však **nebyla součástí realizovaného a ověřeného modelu**.
 
-## 10. Závěr
+## 11. Závěr
 
 V ročníkové práci jsem navrhl a vytvořil řídicí program inteligentního osvětlení modelového rodinného domu pro osm světelných okruhů. Řešení bylo realizováno v prostředí Mosaic 2026.1 pomocí CFC a doplněno o dvě stránky webové vizualizace v nástroji WebMaker.
 
 Program umožňuje samostatné a centrální spínání, časově řízený denní/noční režim, individuální regulaci jasu a jeho uzamčení. Funkce byly ověřovány v simulaci PLC. Projekt ukazuje možnosti využití programovatelného automatu při řízení osvětlení budov.
 
-## 11. Citace
+## 12. Citace
 
 Mosaic - programování PLC. Online. Teco a.s. - Portál. Dostupné z: https://www.tecomat.cz/index.php/sw-nastroje/mosaic-programovani-plc. [cit. 2026-12-18].
 + AI (Teco AI nebo ChatGPT)
